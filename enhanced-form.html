@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Form</title>
+</head>
+<body>
+
+    <header>
+        <h1>Event Registration</h1>
+        <p>Welcome to our annual tech conference registration page. Please read the details and fill out the form below.</p>
+    </header>
+
+    <main>
+        <!-- Informational Section with Lists -->
+        <section>
+            <h2>Why Attend?</h2>
+            <ul>
+                <li>Learn from industry experts</li>
+                <li>Networking opportunities</li>
+                <li>Hands-on workshops</li>
+            </ul>
+        </section>
+
+        <!-- Table of Schedule -->
+        <section>
+            <h2>Conference Schedule</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Session</th>
+                        <th>Speaker</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>09:00 AM</td>
+                        <td>Opening Keynote</td>
+                        <td>Fred Musyoka</td>
+                    </tr>
+                    <tr>
+                        <td>11:00 AM</td>
+                        <td>AI in 2025</td>
+                        <td>Jane Wairimu</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Media Section -->
+        <section>
+            <h2>Event Preview</h2>
+            <figure>
+                <img src="conference hall.jpg" alt="Conference Hall" width="400" height="200">
+                <figcaption>Our last year's conference was a great success!</figcaption>
+            </figure>
+            <video width="400" controls>
+                <source src="sample-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <!-- Registration Form -->
+        <section>
+            <h2>Register Now</h2>
+            <form action="/submit" method="post" autocomplete="on">
+                
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname" name="fullname" placeholder="John Doe" required><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required><br><br>
+
+                    <label for="phone">Phone:</label><br>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="0712345689" required><br><br>
+
+                    <label for="dob">Date of Birth:</label><br>
+                    <input type="date" id="dob" name="dob" required><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Event Preferences</legend>
+                    
+                    <label for="session">Preferred Session:</label><br>
+                    <select id="session" name="session" required>
+                        <option value="">--Select--</option>
+                        <option value="morning">Morning</option>
+                        <option value="afternoon">Afternoon</option>
+                        <option value="full">Full Day</option>
+                    </select><br><br>
+
+                    <label>Workshops:</label><br>
+                    <input type="checkbox" id="ai" name="workshop" value="AI">
+                    <label for="ai">AI Trends</label><br>
+                    <input type="checkbox" id="iot" name="workshop" value="IoT">
+                    <label for="iot">IoT Applications</label><br><br>
+
+                    <label>Meal Preference:</label><br>
+                    <input type="radio" id="veg" name="meal" value="Vegetarian" required>
+                    <label for="veg">Vegetarian</label><br>
+                    <input type="radio" id="nonveg" name="meal" value="Non-Vegetarian">
+                    <label for="nonveg">Non-Vegetarian</label><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Other Details</legend>
+                    
+                    <label for="comments">Additional Comments:</label><br>
+                    <textarea id="comments" name="comments" placeholder="Your comments here..."></textarea><br><br>
+
+                    <label for="readonlyField">Registration Code (readonly):</label><br>
+                    <input type="text" id="readonlyField" value="CONF2025" readonly><br><br>
+                </fieldset>
+
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Clear Form</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tech Conference. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
